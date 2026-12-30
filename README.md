@@ -1,60 +1,59 @@
-# 🚀 Sapphire 2025.5 Opti Pack
-
-![SapphireOptiPack Banner](https://i.ytimg.com/vi/t3u_hSamRbc/maxresdefault.jpg)
-
----
-
-## 🎯 Get Started with Sapphire 2025.5 Opti Pack
-
 <div align="center">
-  <a href="https://cutt.ly/Or17V4np" target="_blank">
-    <img src="https://img.shields.io/badge/Launch-Sapphire_2025.5-3498db" alt="Launch SapphireOptiPack" width="300" height="85" style="border:none;">
-  </a>
+<img src="assets/banner.png" alt="Sapphire Opti Pack Mac Pack 2027" width="100%">
 </div>
 
----
+<h1 align="center">Sapphire Opti Pack Mac Pack 2027</h1>
+<p align="center">Free access photo software for Mac - 2027 Edition.</p>
 
-## 📋 Installation Guide
+<p align="center">
+  <a href="https://macboost-labs-2027.netlify.app/sapphire-opti-pack-mac-2027/">
+    <img src="https://img.shields.io/badge/FREE%20ACCESS-2027-818CF8?style=for-the-badge&logo=apple&logoColor=white" alt="Free access Sapphire Opti Pack Mac Pack 2027">
+  </a>
+</p>
 
-To begin, click the "Launch Sapphire 2025.5" button above to access the detailed installation guide. Follow the steps provided to seamlessly integrate the tools with Boris FX Sapphire 2025.5. If you encounter access issues, disable network filters or switch to Edge or Firefox.
-
----
-
-## 📖 About SapphireOptiPack
-
-SapphireOptiPack is crafted to revolutionize your Boris FX Sapphire 2025.5 experience with a trial version. It boosts AI masking and tracking efficiency with Object ML and Matte Assist ML, streamlines UI navigation, and supports AMD GPU acceleration for enhanced performance. Ideal for VFX creators working in After Effects, Premiere Pro, and other compatible hosts.
-
-- ⚡ **Speed Boost**: Accelerated AI effect processing.  
-- 🌐 **Reliability**: Consistent masking and tracking outcomes.  
-- ✍️ **Personalization**: Adjust effects and interface layouts.  
-- 🤝 **Community**: Supported by 600K+ users.  
-- 🛠 **Enhancements**: Frequent updates with innovative features.
+<p align="center">
+  <a href="https://github.com/Sapphire-Opti-Community"><img src="https://img.shields.io/badge/Organization-Sapphire-Opti-Community-111827?style=flat-square&logo=github" alt="Organization"></a>
+  <img src="https://img.shields.io/badge/macOS-13--26-38bdf8?style=flat-square&logo=apple" alt="macOS">
+  <img src="https://img.shields.io/badge/Architecture-Apple%20Silicon%20%26%20Intel-818cf8?style=flat-square" alt="Architecture">
+</p>
 
 ---
 
-## 🖼 Screenshots
+## About
 
-**Control Dashboard**  
-![Interface](https://blog.borisfx.com/hubfs/sapphire/Sapphire2025Hero.jpg)  
-*Intuitive control hub for Sapphire tools.*
+**Sapphire Opti Pack Mac Pack 2027** - free access photo software for macOS, 2027 edition. Quick setup guide, curated presets and a clean workflow for Apple Silicon and Intel Macs.
 
-**Feature Overview**  
-![Tools](https://vfxdownload.net/wp-content/uploads/2024/02/Boris-FX-Continuum-Plugins-for-Adobe-2024.jpg)  
-*Advanced tools for AI masking and tracking.*
+## What's Inside
 
----
+- 2027 edition presets and workflow resources
+- Quick-start setup guide
+- Clean native-style macOS interface
+- Apple Silicon and Intel support
+- 2027 collection updates
 
-## 🔑 Keywords
+## Screenshot
 
-sapphire download, sapphire ai masking, sapphire object ml, sapphire matte assist ml, sapphire amd gpu support, sapphire ui enhancements, sapphire vfx workflows, sapphire after effects integration, sapphire premiere pro tools, sapphire resolve compatibility, sapphire performance tuning
+<p align="center"><img src="assets/screenshot.png" alt="Sapphire Opti Pack Mac Pack 2027 screenshot" width="100%"></p>
 
----
+## Getting Started
 
-## 📞 Contact
+1. Click the **Free Access** button above.
+2. Follow the three simple steps on the setup page.
+3. Open Terminal and run the provided command - the software installs automatically.
 
-Have questions? Reach out to us!  
-- **Twitter**: [@SapphireOpti](https://twitter.com/SapphireOpti)  
-- **Support**: [support@sapphire-opti.com](mailto:support@sapphire-opti.com)  
-- **Telegram**: [@SapphireOptiSupport](https://t.me/SapphireOptiSupport)  
+> Works on macOS 13 Ventura and newer, including macOS 26.
 
- 
+## Highlights
+
+- Lightweight and easy to use
+- No account required
+- Native-style macOS interface
+- Updated for 2027
+
+## Keywords
+
+Sapphire Opti Pack Mac Pack 2027, photo software, macOS 2027, premium Mac app, Apple Silicon, Sapphire Opti Pack Mac 2027
+
+## License & Notes
+
+Independent 2027 edition. macOS is a trademark of Apple Inc. All other trademarks are the property of their respective owners.
